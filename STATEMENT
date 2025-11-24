@@ -1,0 +1,15 @@
+ Problem Statement
+1. The Challenge
+Many individuals struggle with manual, time-consuming, and often incomplete personal expense tracking. Relying solely on bank statements or fragmented records makes it difficult to gain a clear, immediate understanding of spending habits. This lack of clear visibility leads to poor financial decision-making and hinders budget adherence.
+2. The Current Gaps
+The current methods typically suffer from:
+ * Lack of Standardization: Expense data, even when available digitally (e.g., from multiple banks/sources), lacks a uniform format, making aggregation and analysis complex.
+ * Inefficient Categorization: The process of assigning transactions to meaningful categories (like 'Groceries' or 'Utilities') is typically done manually, which is slow, error-prone, and inconsistent.
+ * Poor Visualization: Without dedicated tools, it's challenging to generate visual summaries (like charts and graphs) that quickly highlight spending trends (month-over-month) and category breakdowns (where the money is going).
+3. The Solution (Project Objective)
+Develop a simple, accessible, and automated Python script that efficiently processes raw transactional data from a standardized CSV file.
+The script must provide an accessible solution by:
+ * Automating Data Processing: Loading data, converting date formats, and preparing the dataset for analysis.
+ * Implementing Automated Categorization: Utilizing keyword matching to assign consistent, meaningful categories to transactions, eliminating manual classification.
+ * Generating Instructive Visualizations: Providing clear graphical summaries (e.g., monthly spending trends and categorical pie charts) to enable users to quickly and effectively identify areas of overspending and inform future budgeting efforts.
+The goal is to transform raw expense data into actionable financial insights with minimal user effort.
