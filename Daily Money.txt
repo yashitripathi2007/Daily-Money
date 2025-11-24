@@ -1,0 +1,47 @@
+💰 Simple Python Expense Tracker
+This project is a basic command-line expense tracker and visualization tool built using Python and the Pandas library. It reads expense data from a CSV file, categorizes transactions, and generates informative summary plots (Pie Chart and Bar Chart) using Matplotlib.
+✨ Features
+ * CSV Data Handling: Loads expense data from a local sample_expenses.csv file.
+ * Automatic Categorization: Uses keywords in the description to automatically assign an expense category (e.g., 'Groceries', 'Dining Out').
+ * Monthly Aggregation: Groups expenses to calculate total spending per month.
+ * Visualization: Generates two plots for quick analysis:
+   * Pie Chart: Shows the percentage breakdown of spending by category.
+   * Bar Chart: Visualizes total spending trends across different months.
+🛠️ Prerequisites
+You need Python installed on your system. This script requires the following libraries:
+ * Pandas
+ * Matplotlib
+ * NumPy (often installed with Pandas)
+🚀 Installation and Setup
+1. Install Dependencies
+Open your terminal or command prompt and run the following command to install the required Python libraries:
+pip install pandas matplotlib numpy
+
+2. Save the Code
+Save the entire script (including the categorize_expense and main block) into a file named, for example, expense_tracker.py.
+3. Run the Script
+The first time you run the script, it will automatically create a sample_expenses.csv file if one doesn't exist, process the data, and display the charts.
+python expense_tracker.py
+
+📂 Data Format
+The script expects the expense data to be in a CSV file named sample_expenses.csv with the following columns:
+| Column Name | Data Type | Description | Example |
+|---|---|---|---|
+| date | Date (YYYY-MM-DD) | The date the expense occurred. | 2023-01-01 |
+| description | Text | A brief description of the expense. | Coffee shop morning brew |
+| amount | Float | The amount of the expense (in INR). | 100.0 |
+> Note: The currency is set to Indian Rupees (INR) in the sample data and plot labels.
+
+⚙️ Customization
+You can easily customize the core logic in the categorize_expense function to better suit your spending habits:
+def categorize_expense(description):
+    """Assigns an expense category based on keywords in the description."""
+    desc = description.lower()
+    
+    # Add or modify categories here
+    if any(keyword in desc for keyword in ['grocery', 'food']):
+        return 'Groceries'
+    # ... more categories
+    
+    else:
+        return 'Other'
